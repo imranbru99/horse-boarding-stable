@@ -248,5 +248,7 @@ Staff: barn-facing stall and appointment updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
